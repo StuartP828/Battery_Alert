@@ -1,0 +1,15 @@
+# Python artifacts
+__pycache__/
+*.pyc
+
+# PyInstaller artifacts
+build/
+dist/
+*.spec
+
+# Personal Settings
+config.json
+
+# Environments
+venv/
+.env
